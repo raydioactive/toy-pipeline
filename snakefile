@@ -1,1 +1,2 @@
 # toy pipeline
+# configuration options
