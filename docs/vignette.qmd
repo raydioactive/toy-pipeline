@@ -1,2 +1,3 @@
 this is a vignette yay
 Nova is assigned to write this vignette
+need to start by finding an example data set
