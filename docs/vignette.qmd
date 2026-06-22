@@ -1,5 +1,5 @@
 ---
-title: toy pipeline
+title: toy pipeline vignette
 format: html
 ---
 this is a vignette yay
