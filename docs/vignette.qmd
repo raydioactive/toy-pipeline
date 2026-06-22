@@ -1,2 +1,3 @@
 this is a vignette yay
 Nova is assigned to write this vignette
+this is a qmd so we need a header and we can include our code and output in the vignette
